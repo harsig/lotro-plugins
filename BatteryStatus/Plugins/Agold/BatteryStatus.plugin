@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<Plugin>
+  <Information>
+    <Name>BatteryStatus</Name>
+    <Author>Agold</Author>
+    <Version>1.0</Version>
+    <Description>Shows the laptop battery level in game. Needs the battery-feeder helper running on the host.</Description>
+  </Information>
+  <Package>Agold.BatteryStatus.Main</Package>
+  <Configuration Apartment="BatteryStatus" />
+</Plugin>

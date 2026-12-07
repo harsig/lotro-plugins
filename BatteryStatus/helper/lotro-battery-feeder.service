@@ -1,0 +1,9 @@
+[Unit]
+Description=Battery status feeder for the LOTRO BatteryStatus plugin
+
+[Service]
+ExecStart=%h/.local/bin/lotro-battery-feeder
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
